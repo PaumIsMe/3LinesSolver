@@ -430,7 +430,7 @@ def apply_hard_save(goal_list):
             continue
 
         # Tram where you do not end on a hard save
-        if g.name == "Tram Pass":
+        if g.name == "Ride Tram to Hive":
 
             # Tram is not a hard save
             if "Unlock Hidden Station Stag" in goal_list_names or "DV" in goal_list_names:
